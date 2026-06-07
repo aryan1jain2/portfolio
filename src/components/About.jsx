@@ -3,7 +3,7 @@ import circleSvg from '../assets/circleicon.svg'
 
 const About = () => {
   return (
-    <div id='about' className="flex overflow-hidden justify-between flex-col items-start pt-8 pb-14 pr-20 pl-6 w-full h-full text-xl xl:text-2xl font-light leading-6 text-black bg-green-100 rounded-3xl ">
+    <div id='about' className="flex overflow-hidden justify-between flex-col items-start box w-full h-full text-xl xl:text-2xl font-light leading-6 text-black bg-green-100 ">
       <img loading="lazy" src={circleSvg} alt="" className="object-contain aspect-square w-[38px] mt" />
       {/* <circleSvg></circleSvg> */}
       
